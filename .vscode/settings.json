@@ -1,5 +1,7 @@
 {
     "files.associations": {
         "*.tcc": "cpp"
-    }
+    },
+    "cmake.configureOnOpen": true,
+    "cmake.sourceDirectory": "E:/ESP32/2432S028-R/TankMonSpriteHttp/.pio/libdeps/esp32dev/LovyanGFX"
 }
